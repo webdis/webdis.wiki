@@ -1,3 +1,3 @@
-Welcome to the Webdis wiki!
+Welcome to the Wiki on the Webdis repo.
 
-These will contain all the documentation for using Webdis, as well as extending it, and more.
+If you are looking for the Documentation, please head to our [GitBook](https://elijahcruz12.gitbook.io/webdis-documentation/).
